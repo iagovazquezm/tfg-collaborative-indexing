@@ -106,5 +106,5 @@ ruta_datos = os.path.join(output_dir, f"interactions_{nombre_base}.csv")
 # Exportamos a CSV. index=False es importante para no guardar la columna numérica automática que añade Pandas.
 df_filtrado.to_csv(ruta_datos, index=False)
 
-print("\n✅ PREPROCESADO COMPLETADO CON ÉXITO")
+print("\nPREPROCESADO COMPLETADO CON ÉXITO")
 print(f"   -> Datos guardados en: {ruta_datos} ({len(df_filtrado)} filas)")
