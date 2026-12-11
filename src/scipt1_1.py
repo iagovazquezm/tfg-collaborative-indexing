@@ -29,7 +29,7 @@ if args.dataset:
     if opcion_arg in ['movielens', 'librarything']:
         DATASET_ELEGIDO = "MovieLens" if opcion_arg == 'movielens' else "LibraryThing"
     else:
-        print(f"❌ Argumento '{args.dataset}' no válido. Ignorando...")
+        print(f"Argumento '{args.dataset}' no válido. Ignorando...")
 
 # 2. Si no pasó argumento o escribió algo mal, activamos el bucle interactivo de seguridad
 while DATASET_ELEGIDO is None:
