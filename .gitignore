@@ -1,0 +1,27 @@
+.venv/
+venv/
+
+# Entornos y secretos locales
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Datos y resultados generados
+datasets/
+datasets_procesados/
+embeddings_output/
