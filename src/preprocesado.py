@@ -276,7 +276,7 @@ def main() -> None:
     df_val.to_csv(rutas["val"], index=False, encoding="utf-8")
     df_test.to_csv(rutas["test"], index=False, encoding="utf-8")
 
-    print("\n✅ PREPROCESADO COMPLETADO CON ÉXITO")
+    print("\nPREPROCESADO COMPLETADO CON ÉXITO")
     for split, ruta in rutas.items():
         print(f"   -> {split.upper():5s}: {ruta}")
 
